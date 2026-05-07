@@ -1,0 +1,16 @@
+# Experiments
+
+## Baseline
+Used keyword overlap between current and previous study descriptions.
+
+## Improvements
+Added sentence embeddings using all-MiniLM-L6-v2 and cosine similarity scoring.
+
+## What worked
+Semantic similarity improved matching between similar radiology studies.
+
+## What failed
+Very short study descriptions occasionally produced weak similarity scores.
+
+## Future improvements
+Use medical-specific embedding models and anatomy normalization.
